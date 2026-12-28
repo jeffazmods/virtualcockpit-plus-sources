@@ -1,0 +1,49 @@
+@ OBRIGADO POR BAIXAR
+Este tutorial explica a tela, página por página.
+Feche quando quiser e abra de novo no menu de pausa, aba TUTORIAL.
+Boa viagem! Jeffaz
+= ABRIR|A TELA
+SEGURE CIMA + TRIÂNGULO (Y)|No carro, motor ligado: os menus abrem. Os mesmos botões fecham.
+L1 E R1|Aba da esquerda, aba da direita.
+SETAS E CRUZ (A)|As setas escolhem, CRUZ confirma. Em AFFICHAGE, as setas mudam o ajuste na hora.
+NO TECLADO|Shift + C abre e fecha. Shift + esquerda ou direita muda de aba.
+= SEU|PAINEL
+UMA TELA SOB MEDIDA|Substitui o painel original e toma a forma dele, diferente em cada carro.
+25 MARCAS|Modelos de 2015 ou mais novos. Os outros carros mantêm o painel.
+VISTO DE FORA|Se você descer com o motor ligado, a tela continua acesa.
+O HUD|Na visão externa, a mesma tela fica embaixo na tela do jogo.
+= O MAPA|E O GPS
+SUA ROTA|Marque um destino no mapa do jogo: a rota e a próxima curva aparecem.
+ZOOM|Na aba GPS, CIMA e BAIXO aproximam ou afastam o mapa.
+4 ESTILOS|Original, Maps, Vista 3D e Waze. As cores mudam com o dia e a noite.
+SEU LUGAR|Esquerda, direita, centro ou tela cheia, na aba AFFICHAGE.
+= RÁDIO|E MÚSICA
+ESCOLHER UMA ESTAÇÃO|Aba RADIO: escolha com as setas e aperte CRUZ (A).
+SOB DEMANDA|Os programas do jogo estão na mesma lista.
+DESLIGAR|QUADRADO (X) desliga o rádio.
+COM BLUETOOTH++|A música do seu telefone fica no topo da lista. Este mod é opcional.
+= AS|LIGAÇÕES
+LIGAR|Aba CONTACTS: escolha um nome e aperte CRUZ (A).
+ATENDER|CIMA ou BAIXO escolhe atender ou recusar, CRUZ (A) confirma.
+MÃOS NO VOLANTE|O telefone do jogo não aparece, a ligação passa pela tela.
+AS LEGENDAS|Elas passam à esquerda do HUD durante a ligação.
+= MODOS|DE CONDUÇÃO
+SEGURE CIMA + R1|Vai para o próximo modo. No teclado: Shift + 1, 2 ou 3.
+ECO, NORMAL, RACE|Gatilho R2 duro, médio ou livre. O carro mantém todo o desempenho.
+GATILHOS ADAPTÁVEIS|É preciso um controle DualSense e a opção ativada no jogo.
+O PAINEL DE DADOS|Consumo, autonomia e km em ECO e NORMAL. Banco de potência em RACE.
+= PILOTO AUTOMÁTICO|E FREIO DE MÃO
+2 VEZES QUADRADO (X)|Mantém sua velocidade, a partir de 30 km/h, com os menus fechados. O selo verde mostra o valor.
+ULTRAPASSAR, DESLIGAR|R2 acelera sem desligar. O freio ou 2 vezes QUADRADO desligam.
+3 VEZES CRUZ (A)|Parado, trava o freio de mão.
+CRUZ (A) 1 SEGUNDO|Solta o freio de mão.
+= LUZES|E INFOS OBD
+A ABA INFOS OBD|Bateria, pastilhas, pneus, faróis, portas e revisão do seu carro.
+AS TEMPERATURAS|Motor e óleo esquentam ao dirigir e esfriam com o motor desligado.
+UM ALERTA|CÍRCULO (B) fecha. Menus fechados: segure CIMA + CÍRCULO.
+A ABA AUDIO|Ajusta o subwoofer e o equalizador do Subwoofer++, se o carro tiver um.
+= AJUSTAR|A TELA
+4 ESTILOS DE MOSTRADOR|Redondo, bordas, dois redondos e angular.
+O HUD|Visível ou oculto, tamanho 50-100 %, opacidade 20-100 %.
+COR E ÍCONES|Cor da tela e 10 ícones de posição à escolha.
+MINI MAPA|O mini mapa do jogo fica oculto no carro. Você pode mostrá-lo aqui.

@@ -1,0 +1,49 @@
+@ DANKE FÜRS HERUNTERLADEN
+Diese Anleitung erklärt die Anzeige, Seite für Seite.
+Du kannst sie jederzeit schließen und im Pausenmenü im Tab TUTORIAL wieder öffnen.
+Gute Fahrt! Jeffaz
+= ANZEIGE|ÖFFNEN
+OBEN HALTEN + DREIECK (Y)|Im Auto bei laufendem Motor: Die Menüs öffnen sich. Dieselben Tasten schließen sie.
+L1 UND R1|Tab links, Tab rechts.
+PFEILE UND KREUZ (A)|Pfeile wählen, KREUZ bestätigt. In AFFICHAGE ändern die Pfeile den Wert sofort.
+AUF DER TASTATUR|Umschalt + C öffnet und schließt. Umschalt + links oder rechts wechselt den Tab.
+= DEIN|TACHO
+EIN BILDSCHIRM NACH MASS|Er ersetzt den Originaltacho und nimmt seine Form an, in jedem Auto anders.
+25 MARKEN|Modelle ab 2015. Andere Autos behalten ihren Tacho.
+VON AUSSEN|Steigst du bei laufendem Motor aus, bleibt der Bildschirm an.
+DAS HUD|In der Außenansicht erscheint dieselbe Anzeige unten im Spielbild.
+= KARTE|UND GPS
+DEINE ROUTE|Setze ein Ziel auf der Spielkarte: Route und nächste Abbiegung erscheinen.
+ZOOM|Im Tab GPS vergrößern und verkleinern OBEN und UNTEN die Karte.
+4 STILE|Original, Maps, 3D-Ansicht und Waze. Die Farben folgen Tag und Nacht.
+IHR PLATZ|Links, rechts, Mitte oder Vollbild, im Tab AFFICHAGE.
+= RADIO|UND MUSIK
+SENDER WÄHLEN|Tab RADIO: mit den Pfeilen wählen, dann KREUZ (A).
+AUF ABRUF|Die Sendungen des Spiels stehen in derselben Liste.
+AUSSCHALTEN|QUADRAT (X) schaltet das Radio aus.
+MIT BLUETOOTH++|Die Musik deines Handys steht oben in der Liste. Dieser Mod ist optional.
+= DIE|ANRUFE
+ANRUFEN|Tab CONTACTS: Namen wählen, dann KREUZ (A).
+ANNEHMEN|OBEN oder UNTEN wählt annehmen oder ablehnen, KREUZ (A) bestätigt.
+HÄNDE AM LENKRAD|Das Handy des Spiels bleibt weg, der Anruf läuft über die Anzeige.
+UNTERTITEL|Sie laufen beim Anruf links neben dem HUD.
+= DIE|FAHRMODI
+OBEN HALTEN + R1|Nächster Modus. Auf der Tastatur: Umschalt + 1, 2 oder 3.
+ECO, NORMAL, RACE|R2-Taste schwer, mittel oder frei. Das Auto behält seine volle Leistung.
+ADAPTIVE TRIGGER|Du brauchst einen DualSense-Controller und die Option im Spiel.
+DAS INFOFELD|Verbrauch, Reichweite und km in ECO und NORMAL. Leistungskurve in RACE.
+= TEMPOMAT|UND HANDBREMSE
+2 MAL QUADRAT (X)|Hält dein Tempo, ab 30 km/h, bei geschlossenen Menüs. Das grüne Zeichen zeigt es an.
+ÜBERHOLEN, AUSSCHALTEN|R2 beschleunigt, ohne ihn auszuschalten. Bremse oder 2 mal QUADRAT schaltet ihn aus.
+3 MAL KREUZ (A)|Im Stand: Handbremse feststellen.
+KREUZ (A) 1 SEKUNDE|Löst die Handbremse.
+= WARNLEUCHTEN|UND INFOS OBD
+DER TAB INFOS OBD|Batterie, Bremsbeläge, Reifen, Licht, Türen und Wartung deines Autos.
+TEMPERATUREN|Motor und Öl werden beim Fahren warm und kühlen bei Motor aus ab.
+EINE WARNUNG|KREIS (B) schließt sie. Menüs geschlossen: OBEN halten + KREIS.
+DER TAB AUDIO|Stellt Subwoofer und Equalizer von Subwoofer++ ein, falls im Auto eingebaut.
+= ANZEIGE|EINSTELLEN
+4 TACHO-STILE|Rund, Ränder, zwei Runde und kantig.
+DAS HUD|Sichtbar oder aus, Größe 50-100 %, Deckkraft 20-100 %.
+FARBE UND SYMBOLE|Farbe der Anzeige und 10 Positionssymbole zur Wahl.
+MINIKARTE|Die Minikarte des Spiels ist im Auto aus. Hier kannst du sie wieder zeigen.

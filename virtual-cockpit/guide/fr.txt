@@ -1,0 +1,49 @@
+@ MERCI D'AVOIR TÉLÉCHARGÉ
+Ce tutoriel t'explique l'afficheur, page par page.
+Tu peux le fermer quand tu veux et le rouvrir depuis le menu pause, onglet TUTORIEL.
+Bonne route ! Jeffaz
+= OUVRIR|L'AFFICHEUR
+HAUT TENU + TRIANGLE (Y)|En voiture, moteur allumé : les menus s'ouvrent. Les mêmes boutons les ferment.
+L1 ET R1|Onglet de gauche, onglet de droite.
+FLÈCHES ET CROIX (A)|Les flèches choisissent, CROIX confirme. Dans AFFICHAGE, les flèches changent tout de suite le réglage.
+AU CLAVIER|Maj + C ouvre et ferme. Maj + gauche ou droite change d'onglet.
+= TON|COMPTEUR
+UN ÉCRAN SUR MESURE|Il remplace le compteur d'origine et prend sa forme, différente dans chaque voiture.
+25 MARQUES|Modèles de 2015 ou plus récents. Les autres voitures gardent leur compteur.
+VU DE DEHORS|Si tu descends moteur allumé, l'écran reste allumé.
+LE HUD|En vue extérieure, le même afficheur se pose en bas de l'écran du jeu.
+= LA CARTE|ET LE GPS
+TON TRAJET|Mets une destination sur la carte du jeu : le trajet et la prochaine direction s'affichent.
+ZOOM|Dans l'onglet GPS, HAUT et BAS rapprochent ou éloignent la carte.
+4 STYLES|Original, Maps, Vue 3D et Waze. Les couleurs changent avec le jour et la nuit.
+SA PLACE|À gauche, à droite, au centre ou en plein écran, dans l'onglet AFFICHAGE.
+= LA RADIO|ET LA MUSIQUE
+CHOISIR UNE STATION|Onglet RADIO : choisis avec les flèches, puis CROIX (A).
+À LA DEMANDE|Les émissions du jeu sont dans la même liste.
+ÉTEINDRE|CARRÉ (X) coupe la radio.
+AVEC BLUETOOTH++|La musique de ton téléphone est en haut de la liste. Ce mod n'est pas obligatoire.
+= LES|APPELS
+APPELER|Onglet CONTACTS : choisis un nom, puis CROIX (A).
+RÉPONDRE|HAUT ou BAS choisit prendre ou refuser, CROIX (A) confirme.
+LES MAINS SUR LE VOLANT|Le téléphone du jeu ne sort pas, l'appel passe par l'afficheur.
+LES SOUS-TITRES|Ils défilent à gauche du HUD pendant l'appel.
+= MODES|DE CONDUITE
+HAUT TENU + R1|Passe au mode suivant. Au clavier : Maj + 1, 2 ou 3.
+ECO, NORMAL, RACE|Gâchette R2 dure, moyenne ou libre. La voiture garde toutes ses performances.
+GÂCHETTES ADAPTATIVES|Il faut une manette DualSense et l'option activée dans le jeu.
+LE VOLET D'INFOS|Consommation, autonomie et km en ECO et NORMAL. Banc de puissance en RACE.
+= RÉGULATEUR|ET FREIN À MAIN
+2 FOIS CARRÉ (X)|Garde ta vitesse, à partir de 30 km/h, menus fermés. La pastille verte montre la vitesse gardée.
+DÉPASSER, COUPER|R2 accélère sans le couper. Le frein ou 2 fois CARRÉ le coupent.
+3 FOIS CROIX (A)|À l'arrêt, bloque le frein à main.
+CROIX (A) 1 SECONDE|Relâche le frein à main.
+= VOYANTS|ET INFOS OBD
+L'ONGLET INFOS OBD|Batterie, plaquettes, pneus, feux, portes et révision de ta voiture.
+LES TEMPÉRATURES|Le moteur et l'huile chauffent en roulant et refroidissent moteur éteint.
+UNE ALERTE|ROND (B) la ferme. Menus fermés : HAUT tenu + ROND.
+L'ONGLET AUDIO|Règle le caisson et l'égaliseur de Subwoofer++, s'il y en a un dans la voiture.
+= RÉGLER|L'AFFICHAGE
+4 STYLES DE CADRANS|Rond, Bords, Deux ronds et Anguleux.
+LE HUD|Affiché ou masqué, taille 50-100 %, opacité 20-100 %.
+COULEUR ET ICÔNES|Couleur de l'afficheur et 10 icônes de position au choix.
+MINI MAP|La mini-carte du jeu est cachée en voiture. Tu peux la remettre ici.

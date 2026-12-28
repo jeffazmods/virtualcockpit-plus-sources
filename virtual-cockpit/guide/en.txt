@@ -1,0 +1,49 @@
+@ THANK YOU FOR DOWNLOADING
+This tutorial explains the display, page by page.
+Close it whenever you like and open it again from the pause menu, TUTORIAL tab.
+Have a good drive! Jeffaz
+= OPEN|THE DISPLAY
+HOLD UP + TRIANGLE (Y)|In the car, engine on: the menus open. The same buttons close them.
+L1 AND R1|Tab on the left, tab on the right.
+ARROWS AND CROSS (A)|The arrows choose, CROSS confirms. In AFFICHAGE, the arrows change the setting right away.
+ON THE KEYBOARD|Shift + C opens and closes. Shift + left or right changes tabs.
+= YOUR|GAUGES
+A MADE-TO-MEASURE SCREEN|It replaces the original gauges and takes their shape, different in each car.
+25 BRANDS|Models from 2015 or newer. Other cars keep their gauges.
+FROM OUTSIDE|If you get out with the engine on, the screen stays on.
+THE HUD|In third person, the same display sits at the bottom of the game screen.
+= THE MAP|AND GPS
+YOUR ROUTE|Set a destination on the game map: the route and the next turn appear.
+ZOOM|In the GPS tab, UP and DOWN zoom the map in or out.
+4 STYLES|Original, Maps, 3D view and Waze. The colors follow day and night.
+ITS PLACE|Left, right, center or full screen, in the AFFICHAGE tab.
+= RADIO|AND MUSIC
+CHOOSE A STATION|RADIO tab: choose with the arrows, then CROSS (A).
+ON DEMAND|The game's shows are in the same list.
+TURN IT OFF|SQUARE (X) turns the radio off.
+WITH BLUETOOTH++|Your phone's music is at the top of the list. This mod is optional.
+= PHONE|CALLS
+CALL|CONTACTS tab: choose a name, then CROSS (A).
+ANSWER|UP or DOWN chooses answer or decline, CROSS (A) confirms.
+HANDS ON THE WHEEL|The game phone stays hidden, the call goes through the display.
+SUBTITLES|They scroll to the left of the HUD during the call.
+= DRIVING|MODES
+HOLD UP + R1|Goes to the next mode. On the keyboard: Shift + 1, 2 or 3.
+ECO, NORMAL, RACE|Hard, medium or free R2 trigger. The car keeps its full performance.
+ADAPTIVE TRIGGERS|You need a DualSense controller and the option turned on in the game.
+THE INFO PANEL|Fuel use, range and km in ECO and NORMAL. Power graph in RACE.
+= CRUISE CONTROL|AND HANDBRAKE
+SQUARE (X) TWICE|Keeps your speed, from 30 km/h, menus closed. The green badge shows the speed.
+OVERTAKE, TURN OFF|R2 speeds up without turning it off. The brake or SQUARE twice turns it off.
+CROSS (A) 3 TIMES|When stopped, locks the handbrake.
+CROSS (A) 1 SECOND|Releases the handbrake.
+= WARNINGS|AND INFOS OBD
+THE INFOS OBD TAB|Battery, brake pads, tires, lights, doors and service of your car.
+TEMPERATURES|Engine and oil warm up as you drive and cool down with the engine off.
+AN ALERT|CIRCLE (B) closes it. Menus closed: hold UP + CIRCLE.
+THE AUDIO TAB|Sets the Subwoofer++ subwoofer and equalizer, if the car has one.
+= DISPLAY|SETTINGS
+4 DIAL STYLES|Round, edges, two rounds and angular.
+THE HUD|Shown or hidden, size 50-100%, opacity 20-100%.
+COLOR AND ICONS|Color of the display and 10 position icons to choose from.
+MINIMAP|The game's minimap is hidden in the car. You can bring it back here.

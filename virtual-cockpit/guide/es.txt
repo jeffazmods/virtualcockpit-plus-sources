@@ -1,0 +1,49 @@
+@ GRACIAS POR DESCARGAR
+Este tutorial explica la pantalla, página por página.
+Ciérralo cuando quieras y ábrelo de nuevo en el menú de pausa, pestaña TUTORIAL.
+¡Buen viaje! Jeffaz
+= ABRIR|LA PANTALLA
+MANTÉN ARRIBA + TRIÁNGULO (Y)|En el coche, motor encendido: se abren los menús. Los mismos botones los cierran.
+L1 Y R1|Pestaña izquierda, pestaña derecha.
+FLECHAS Y CRUZ (A)|Las flechas eligen, CRUZ confirma. En AFFICHAGE, las flechas cambian el ajuste al momento.
+EN EL TECLADO|Mayús + C abre y cierra. Mayús + izquierda o derecha cambia de pestaña.
+= TU CUADRO|DE MANDOS
+UNA PANTALLA A MEDIDA|Sustituye al cuadro original y toma su forma, distinta en cada coche.
+25 MARCAS|Modelos de 2015 o más nuevos. Los demás coches conservan su cuadro.
+VISTA DESDE FUERA|Si bajas con el motor encendido, la pantalla sigue encendida.
+EL HUD|En vista exterior, la misma pantalla aparece abajo en el juego.
+= EL MAPA|Y EL GPS
+TU RUTA|Marca un destino en el mapa del juego: aparecen la ruta y el próximo giro.
+ZOOM|En la pestaña GPS, ARRIBA y ABAJO acercan o alejan el mapa.
+4 ESTILOS|Original, Maps, Vista 3D y Waze. Los colores cambian con el día y la noche.
+SU LUGAR|Izquierda, derecha, centro o pantalla completa, en la pestaña AFFICHAGE.
+= RADIO|Y MÚSICA
+ELEGIR UNA EMISORA|Pestaña RADIO: elige con las flechas y pulsa CRUZ (A).
+A LA CARTA|Los programas del juego están en la misma lista.
+APAGAR|CUADRADO (X) apaga la radio.
+CON BLUETOOTH++|La música de tu teléfono está arriba de la lista. Este mod es opcional.
+= LAS|LLAMADAS
+LLAMAR|Pestaña CONTACTS: elige un nombre y pulsa CRUZ (A).
+RESPONDER|ARRIBA o ABAJO elige aceptar o rechazar, CRUZ (A) confirma.
+LAS MANOS AL VOLANTE|El teléfono del juego no sale, la llamada pasa por la pantalla.
+LOS SUBTÍTULOS|Pasan a la izquierda del HUD durante la llamada.
+= MODOS|DE CONDUCCIÓN
+MANTÉN ARRIBA + R1|Pasa al modo siguiente. En el teclado: Mayús + 1, 2 o 3.
+ECO, NORMAL, RACE|Gatillo R2 duro, medio o libre. El coche conserva todo su rendimiento.
+GATILLOS ADAPTATIVOS|Necesitas un mando DualSense y la opción activada en el juego.
+EL PANEL DE DATOS|Consumo, autonomía y km en ECO y NORMAL. Banco de potencia en RACE.
+= CONTROL DE CRUCERO|Y FRENO DE MANO
+2 VECES CUADRADO (X)|Mantiene tu velocidad, desde 30 km/h, con los menús cerrados. La insignia verde la muestra.
+ADELANTAR, APAGAR|R2 acelera sin apagarlo. El freno o 2 veces CUADRADO lo apagan.
+3 VECES CRUZ (A)|Parado, bloquea el freno de mano.
+CRUZ (A) 1 SEGUNDO|Suelta el freno de mano.
+= TESTIGOS|E INFOS OBD
+LA PESTAÑA INFOS OBD|Batería, pastillas, neumáticos, luces, puertas y revisión de tu coche.
+LAS TEMPERATURAS|El motor y el aceite se calientan al conducir y se enfrían con el motor apagado.
+UNA ALERTA|CÍRCULO (B) la cierra. Menús cerrados: mantén ARRIBA + CÍRCULO.
+LA PESTAÑA AUDIO|Ajusta el subwoofer y el ecualizador de Subwoofer++, si el coche lo lleva.
+= AJUSTAR|LA PANTALLA
+4 ESTILOS DE ESFERAS|Redondo, bordes, dos redondos y angular.
+EL HUD|Visible u oculto, tamaño 50-100 %, opacidad 20-100 %.
+COLOR E ICONOS|Color de la pantalla y 10 iconos de posición a elegir.
+MINI MAPA|El mini mapa del juego se oculta en el coche. Puedes recuperarlo aquí.

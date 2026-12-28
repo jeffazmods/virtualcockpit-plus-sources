@@ -1,0 +1,49 @@
+@ GRAZIE PER IL DOWNLOAD
+Questo tutorial spiega lo schermo, pagina per pagina.
+Puoi chiuderlo quando vuoi e riaprirlo dal menu di pausa, scheda TUTORIAL.
+Buon viaggio! Jeffaz
+= APRIRE|LO SCHERMO
+TIENI SU + TRIANGOLO (Y)|In auto, motore acceso: i menu si aprono. Gli stessi tasti li chiudono.
+L1 E R1|Scheda a sinistra, scheda a destra.
+FRECCE E CROCE (A)|Le frecce scelgono, CROCE conferma. In AFFICHAGE le frecce cambiano subito il valore.
+SULLA TASTIERA|Maiusc + C apre e chiude. Maiusc + sinistra o destra cambia scheda.
+= IL TUO|CRUSCOTTO
+UNO SCHERMO SU MISURA|Sostituisce il cruscotto originale e ne prende la forma, diversa in ogni auto.
+25 MARCHE|Modelli dal 2015 in poi. Le altre auto tengono il loro cruscotto.
+VISTO DA FUORI|Se scendi con il motore acceso, lo schermo resta acceso.
+L'HUD|In vista esterna, lo stesso schermo appare in basso nel gioco.
+= LA MAPPA|E IL GPS
+IL TUO PERCORSO|Metti una destinazione sulla mappa del gioco: appaiono percorso e prossima svolta.
+ZOOM|Nella scheda GPS, SU e GIÙ avvicinano o allontanano la mappa.
+4 STILI|Original, Maps, Vista 3D e Waze. I colori cambiano con il giorno e la notte.
+LA SUA POSIZIONE|Sinistra, destra, centro o schermo intero, nella scheda AFFICHAGE.
+= RADIO|E MUSICA
+SCEGLIERE UNA STAZIONE|Scheda RADIO: scegli con le frecce, poi CROCE (A).
+SU RICHIESTA|I programmi del gioco sono nella stessa lista.
+SPEGNERE|QUADRATO (X) spegne la radio.
+CON BLUETOOTH++|La musica del telefono è in cima alla lista. Questa mod è facoltativa.
+= LE|CHIAMATE
+CHIAMARE|Scheda CONTACTS: scegli un nome, poi CROCE (A).
+RISPONDERE|SU o GIÙ sceglie accetta o rifiuta, CROCE (A) conferma.
+MANI SUL VOLANTE|Il telefono del gioco non appare, la chiamata passa dallo schermo.
+I SOTTOTITOLI|Scorrono a sinistra dell'HUD durante la chiamata.
+= MODALITÀ|DI GUIDA
+TIENI SU + R1|Passa alla modalità seguente. Sulla tastiera: Maiusc + 1, 2 o 3.
+ECO, NORMAL, RACE|Grilletto R2 duro, medio o libero. L'auto mantiene tutte le prestazioni.
+GRILLETTI ADATTIVI|Servono un controller DualSense e l'opzione attiva nel gioco.
+IL PANNELLO DATI|Consumo, autonomia e km in ECO e NORMAL. Banco potenza in RACE.
+= CRUISE CONTROL|E FRENO A MANO
+2 VOLTE QUADRATO (X)|Mantiene la velocità, da 30 km/h, a menu chiusi. Il simbolo verde la mostra.
+SORPASSARE, SPEGNERE|R2 accelera senza spegnerlo. Il freno o 2 volte QUADRATO lo spengono.
+3 VOLTE CROCE (A)|Da fermo, blocca il freno a mano.
+CROCE (A) 1 SECONDO|Rilascia il freno a mano.
+= SPIE|E INFOS OBD
+LA SCHEDA INFOS OBD|Batteria, pastiglie, gomme, luci, porte e tagliando della tua auto.
+LE TEMPERATURE|Motore e olio si scaldano guidando e si raffreddano a motore spento.
+UN AVVISO|CERCHIO (B) lo chiude. Menu chiusi: tieni SU + CERCHIO.
+LA SCHEDA AUDIO|Regola il subwoofer e l'equalizzatore di Subwoofer++, se l'auto ne ha uno.
+= REGOLARE|LO SCHERMO
+4 STILI DI QUADRANTE|Rotondo, bordi, due rotondi e angolare.
+L'HUD|Visibile o nascosto, dimensione 50-100 %, opacità 20-100 %.
+COLORE E ICONE|Colore dello schermo e 10 icone di posizione a scelta.
+MINI MAPPA|La mini mappa del gioco è nascosta in auto. Puoi rimetterla qui.
