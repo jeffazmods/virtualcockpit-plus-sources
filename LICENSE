@@ -1,0 +1,24 @@
+Virtualcockpit++
+Copyright (c) 2026 Jeffaz (jeffazmods). All rights reserved.
+
+This source code is published for reading and verification only.
+Without prior written permission from the author, you may not copy, modify,
+publish, redistribute or sell it, in whole or in part, or publish a modified
+version of the mod.
+
+Viewing and forking this repository on GitHub remain possible as provided by
+the GitHub Terms of Service. They grant no other right.
+
+This notice does not apply to the files of other projects, which keep their own
+license:
+- mtx-connect/vise.h and virtual-cockpit/vise_gameui.hpp: VISE, copyright (c)
+  2026 letilav0, MIT License (licences/LICENSE-VISE.txt)
+
+The software is provided "as is", without warranty of any kind.
+
+------------------------------------------------------------------------------
+
+Tous droits réservés. Ce code est publié pour être lu et vérifié. Sans l'accord
+écrit de l'auteur, il est interdit de le copier, de le modifier, de le
+redistribuer, de le vendre ou de publier une version modifiée du mod.
+Les fichiers de VISE cités plus haut gardent leur licence MIT.
